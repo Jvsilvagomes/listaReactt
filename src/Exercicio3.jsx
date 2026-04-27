@@ -4,7 +4,11 @@ import styles from './Exercicio3.module.css';
 export function Exercicio3() {
   const [segundos, setSegundos] = useState(0);
 
-  // Faça aqui o useEffect que roda apenas quando o contador chegar a 10s
+  useEffect(() => {
+    if (segundos === 10) {
+      alert('Você atingiu 10 segundos!');
+    }
+  }, [segundos]);
 
   
 

@@ -4,11 +4,13 @@ import styles from './Exercicio1.module.css';
 export function Exercicio1() {
   const [contador, setContador] = useState(0);
 
-  // Faça aqui o useEffect que roda apenas quando o componente "nasce"
+  useEffect(() => {
+    console.log('Componente nasceu');
+  }, []);
 
-
-
-  // Faça aqui o useEffect que roda toda vez que o 'contador' muda
+  useEffect(() => {
+    console.log('Contador mudou:', contador);
+  }, [contador]);
 
   
 

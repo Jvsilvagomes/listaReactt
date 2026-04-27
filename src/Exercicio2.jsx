@@ -4,7 +4,11 @@ import styles from './Exercicio2.module.css';
 export function Exercicio2() {
   const [cupom, setCupom] = useState("");
 
-  // Faça aqui o useEffect que roda apenas quando o usuário digitar PROMO10
+  useEffect(() => {
+    if (cupom === 'PROMO10') {
+      alert('Cupom PROMO10 aplicado! 10% de desconto!');
+    }
+  }, [cupom]);
 
   
 
